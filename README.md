@@ -11,8 +11,8 @@ BSc graduation thesis (Management Information Systems, Işık University, 2024) 
 
 ## Key findings
 
-- Deaths from circulatory system diseases were the most frequent cause across vaccination bands.
-- Nationally, most provinces fell into band C for two doses; Istanbul fell into band B and İzmir into band C.
+- Deaths from circulatory system diseases were the most frequent cause across vaccination bands
+- Nationally, most provinces fell into band C for two doses; Istanbul fell into band B and İzmir into band C
 
 ## Files
 
